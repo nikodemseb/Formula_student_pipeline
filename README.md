@@ -16,8 +16,6 @@ A modular ROS 2 (Humble) software stack for an autonomous Formula Student race 
 * ROS packages: `ros-humble-can-msgs`, `ros-humble-velodyne`
 * Optional/External drivers: `peak-linux-driver` (install per vendor manual)
 
-> If dependencies change over time, please update this section accordingly.
-
 ---
 
 ## 🛠️ Installation
@@ -158,12 +156,9 @@ ros2 bag play /path/to/your.bag
 
 ```
 as_pipeline/
-├─ docs/
-│  ├─ architecture_diagram.png
-│  ├─ perception_flowchart.png
-│  └─ system_overview.md
 ├─ launch_files/
 │  └─ launch/
+├─ docker/
 ├─ src/
 │  ├─ controller/
 │  ├─ perception/
@@ -171,9 +166,9 @@ as_pipeline/
 │  ├─ slam/
 │  ├─ can/
 │  └─ utils/
+├─ pytorch/
 ├─ scripts/
 ├─ CMakeLists.txt
-├─ package.xml
 └─ README.md
 ```
 
@@ -184,8 +179,8 @@ as_pipeline/
 * **Languages:** C++, Python
 * **Frameworks:** ROS 2 Humble, GTSAM, g2o, OpenCV, PCL
 * **Drivers/Sensors:** Livox, Velodyne, ZED, CAN (PEAK)
-* **Build:** CMake, colcon
-* **Tools:** Docker (optional), Git
+* **Build:** CMake, colcon,
+* **Tools:** Docker, Git
 
 ---
 
@@ -195,9 +190,7 @@ Developed by members of the **RunningSnail Racing Team (OTH Amberg‑Weiden)**.
 
 **Contacts**
 
-* Lukas Hirsch — *Maintainer*
-* Florian Krebs — *Perception/SLAM*
-* Nikodem Zymla — *Team Lead / Planning & Control*
+* Lukas Hirsch — Florian Krebs — Nikodem Zymla
 
 For inquiries: `nikodem.zymla@gmail.com`
 
@@ -208,18 +201,3 @@ For inquiries: `nikodem.zymla@gmail.com`
 This public repository highlights the architecture and selected modules. The full implementation (including proprietary configs and datasets) can be provided for review upon request.
 
 ---
-
-## 📜 License
-
-Specify a license for the public parts of this repository (e.g., **MIT** or **BSD-3-Clause**). Create a `LICENSE` file at the top level.
-
----
-
-## ✅ Checklist (before you push)
-
-* [ ] All external dependencies are listed under **Prerequisites**
-* [ ] Launch files tested on Ubuntu 22.04 + ROS 2 Humble
-* [ ] No secrets or proprietary configs in the repo
-* [ ] `README.md` updated with any new modules or changes
-* [ ] Optional: add a short demo video/GIF under `docs/`
-
